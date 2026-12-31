@@ -72,7 +72,9 @@ async function render(source: string, lang: string) {
       },
     },
   });
-  return { html: await marked.parse(source), headings };
+  // A wide table scrolls on its own on a phone; tabindex lets the keyboard scroll it.
+  const html = (await marked.parse(source)).replace(/<table>[^]*?<\/table>/g, '<div class="table" tabindex="0">$&</div>');
+  return { html, headings };
 }
 
 /** Click-to-load player: nothing is requested from YouTube but the thumbnail. */
@@ -88,6 +90,10 @@ export function plainText(source: string) {
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/^https?:\/\/\S+$/gm, '')
     .replace(/^\s*(#{1,6}|>|-|\d+\.)\s+/gm, '')
+    .replace(/^\|[\s:|-]+\|$/gm, '')
+    .replace(/^\| | \|$/gm, (edge) => (edge === ' |' ? ';' : ''))
+    .replace(/ \| /g, ', ')
+    .replace(/\\$/gm, '')
     .replace(/\\([*_#.\-])/g, '$1')
     .replace(/\*+/g, '')
     .replace(/\s+/g, ' ')

@@ -16,6 +16,7 @@ plain, neutral. Translate meaning, not word order. Do not soften, strengthen or 
 | legislation / bill | تشريع / مشروع قانون | חקיקה / הצעת חוק |
 | veto | حق النقض (الفيتو) | וטו |
 | electoral district | دائرة انتخابية | מחוז בחירה |
+| electoral block district | دائرة انتخابية مجمّعة | מחוז בחירה רב־נציגי |
 | Founding Committee | اللجنة التأسيسية | הוועדה המייסדת |
 | Section / Article (constitution) | القسم / المادة | סעיף / פרק |
 | two-state / one-state solution | حل الدولتين / حل الدولة الواحدة | פתרון שתי המדינות / פתרון המדינה האחת |

@@ -135,6 +135,9 @@ main { display: block; padding-block-end: var(--gap); }
 .prose hr { border: 0; border-block-start: 1px solid var(--hair); margin-block: 2em; }
 .prose table { border-collapse: collapse; width: 100%; }
 .prose th, .prose td { border-block-end: 1px solid var(--hair); padding: 0.5rem; text-align: start; }
+.prose [align="right"] { text-align: end; }
+.table { overflow-x: auto; }
+@media (max-width: 40rem) { .table { font-size: 0.8125rem; line-height: 1.4; } .prose th, .prose td { padding: 0.4rem 0.25rem; } }
 .lead { font-size: 1.1875rem; }
 .figure { margin: 0 0 2rem; max-width: 52rem; }
 .figure img { display: block; width: auto; max-height: 28rem; }
